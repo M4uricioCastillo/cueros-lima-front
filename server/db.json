@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "cueroslima_admin",
+      "password": "Admin123",
+      "name": "Cueros Lima",
+      "role": "ADMIN_TIENDA"
+    },
+    {
+      "id": 2,
+      "username": "rivera",
+      "password": "Rivera123",
+      "name": "Taller de Calzado Rivera",
+      "role": "CLIENTE",
+      "customerId": 1
+    },
+    {
+      "username": "mauricioc",
+      "password": "Admin1234",
+      "name": "Mauricio Castillo",
+      "role": "CLIENTE",
+      "customerId": 2,
+      "id": 3
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "codigo": "CL-001",
+      "nombre": "Cuero liso",
+      "tipoCuero": "Liso",
+      "descripcion": "Cuero de res liso, color natural",
+      "precioContado": 9,
+      "precioCredito": 10.62,
+      "modalidadVenta": "AMBAS",
+      "estado": "A"
+    },
+    {
+      "id": 2,
+      "codigo": "CL-002",
+      "nombre": "Cuero de res grabado",
+      "tipoCuero": "Res grabado",
+      "descripcion": "Res con grabado texturizado",
+      "precioContado": 8.5,
+      "precioCredito": 10.03,
+      "modalidadVenta": "AMBAS",
+      "estado": "A"
+    },
+    {
+      "id": 3,
+      "codigo": "CL-003",
+      "nombre": "Gamuza de caprino y ovino",
+      "tipoCuero": "Gamuza",
+      "descripcion": "Gamuza suave para forros y acabados",
+      "precioContado": 7.5,
+      "precioCredito": 8.85,
+      "modalidadVenta": "AMBAS",
+      "estado": "A"
+    },
+    {
+      "id": 4,
+      "codigo": "CL-004",
+      "nombre": "Folia de caprino y ovino",
+      "tipoCuero": "Folia",
+      "descripcion": "Folia ligera para marroquinería",
+      "precioContado": 9,
+      "precioCredito": 10.62,
+      "modalidadVenta": "AMBAS",
+      "estado": "A"
+    },
+    {
+      "id": 5,
+      "codigo": "CL-005",
+      "nombre": "Cabritilla",
+      "tipoCuero": "Cabritilla",
+      "descripcion": "Cabritilla fina para calzado",
+      "precioContado": 7.5,
+      "precioCredito": 8.85,
+      "modalidadVenta": "AMBAS",
+      "estado": "A"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "tipoDoc": "RUC",
+      "nroDoc": "20512345671",
+      "nombres": "Taller de Calzado Rivera",
+      "telefono": "987654321",
+      "tipoNegocio": "Taller de calzado",
+      "limiteCredito": 5000,
+      "maxCuotas": 12,
+      "tem": 0.05,
+      "temMora": 0.01,
+      "diaCorte": 20,
+      "diaPago": 30,
+      "estado": "A",
+      "email": "taller@rivera.example",
+      "origen": "TIENDA",
+      "fechaRegistro": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "tipoDoc": "DNI",
+      "nroDoc": "72185998",
+      "nombres": "Mauricio Castillo",
+      "telefono": "993923887",
+      "tipoNegocio": "Taller de confección de carteras",
+      "limiteCredito": 0,
+      "maxCuotas": 12,
+      "tem": 0.05,
+      "temMora": 0.01,
+      "diaCorte": 20,
+      "diaPago": 30,
+      "estado": "A",
+      "origen": "AUTOREGISTRO",
+      "fechaRegistro": "2026-11-30T23:56:01.896Z",
+      "id": 2
+    }
+  ],
+  "purchases": [],
+  "payments": [],
+  "orders": []
+}
